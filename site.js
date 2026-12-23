@@ -156,6 +156,7 @@ const galleryGroups = [
   },
 ];
 const credits = [
+  ["When Tybalt Loved Romeo (Staged Reading)", "Sophia", "", "Jack Seamus"],
   ["Kodachrome", "Photographer (Suzanne)", "Technically Thespians", "Jake Mattinson"],
   ["Almost, Maine", "Gayle; Villian (Waitress)", "The Mechanicals (Singapore/Manila)", "Kevin Lagrange"],
   ["Love & Misdirection", "Beatrice; Helena", "Technically Thespians", "Erica Guthan, Jason Davis"],
